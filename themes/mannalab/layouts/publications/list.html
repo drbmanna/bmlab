@@ -40,7 +40,7 @@
                 {{ with $r.status }}<span class="pub-status">{{ . }}</span>{{ end }}{{ with $r.venue }} &middot; <em>{{ . }}</em>{{ end }}
               </div>
               <div class="pub-badges">
-                {{ with $r.doi }}<a href="{{ . }}" class="pub-badge" target="_blank" rel="noopener">bioRxiv DOI</a>{{ end }}
+                {{ with $r.doi }}<a href="{{ . }}" class="pub-badge" target="_blank" rel="noopener">{{ with $r.server }}{{ . }}{{ else }}bioRxiv{{ end }} DOI</a>{{ end }}
               </div>
             </div>
             {{ with $r.year }}<div class="pub-year-tag">{{ . }}</div>{{ end }}
