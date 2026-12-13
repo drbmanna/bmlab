@@ -6,6 +6,24 @@
 intro: ""
 
 terms:
+  - heading: "Winter 2026–27"
+    courses:
+      - code: "TBIT307L"
+        title: "Environmental Biotechnology"
+        programme: "B.Tech. Biotechnology"
+        type: "Theory"
+        credits: "3 credits · 45 lecture hours"
+        description: >
+          Biological treatment of pollution, from the chemistry of the pollutant to the reactor
+          that removes it. The course starts with pollution sources, physico-chemical parameters,
+          and the role of microbes in the carbon, nitrogen, sulphur, and phosphorus cycles, then
+          moves to microbial degradation pathways for aromatic and aliphatic compounds,
+          metal-microbe interactions, biosorption, and bioaccumulation. Later modules cover in situ
+          and ex situ bioremediation, biofilm and activated sludge systems, nitrogen and phosphorus
+          removal, phytoremediation and rhizoremediation with heavy-metal case studies, aerobic and
+          anoxic bioreactors, microbial fuel cells, and extremophiles studied through metagenomics
+          and metabolomics.
+
   - heading: "Fall 2026–27"
     courses:
       - code: "BBIT327L"
